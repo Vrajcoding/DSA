@@ -2,3 +2,5 @@ a.exe
 *.exe
 *.out
 *.o
+config.bat
+node_modules
